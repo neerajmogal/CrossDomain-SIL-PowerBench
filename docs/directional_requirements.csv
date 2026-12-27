@@ -1,0 +1,7 @@
+requirement_id,description,acceptance,evidence_group
+DIR-001,Explicit initialization and valid measurements,Three safe observations; malformed/nonfinite blocks; exact threshold conventions,shape_and_time and hand_contracts
+DIR-002,Directional hysteresis and recovery,Immediate worsening-direction inhibit and qualified neutral release,hand_contracts and independent_gate
+DIR-003,Immediate mitigation and persistent first fault,Raw OC blocks immediately; second observation latches; first reason retained,latch_reset and hand_contracts
+DIR-004,Controlled reset and recovery timing,Rising edge plus five safe observations; no queued edge; three further recovery observations,latch_reset and hand_contracts
+DIR-005,Independent implementations and actuator,Exact state/output agreement and request sign/magnitude gating; timestamp error <=1e-12,reference_agreement and matlab_agreement and independent_gate
+DIR-006,Complete trustworthy evidence,Exact frozen case set; negative corruption rejection; source/model integrity and save/reopen,execution checks and shape_and_time

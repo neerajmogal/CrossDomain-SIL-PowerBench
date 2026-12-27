@@ -1,0 +1,151 @@
+{
+  "status": "PASS",
+  "environment": "Detached source ZIP, Windows x64, CPython 3.14.6, isolated execution",
+  "fresh_python_tests": {
+    "methods": 44,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0
+  },
+  "fresh_demo": {
+    "mode": "Fresh Python simulation",
+    "profiles": {
+      "automotive": {
+        "requested_current_a": 3.0,
+        "samples": 6001,
+        "final_true_soc": 0.5949999999999672,
+        "final_estimated_soc": 0.5949999999999672,
+        "final_bms_state": "ENABLED"
+      },
+      "stationary": {
+        "requested_current_a": -3.0,
+        "samples": 6001,
+        "final_true_soc": 0.6024999999996833,
+        "final_estimated_soc": 0.6024999999996833,
+        "final_bms_state": "ENABLED"
+      }
+    },
+    "closed_loop": {
+      "shutdown": {
+        "samples": 10001,
+        "checks": {
+          "complete_finite": true,
+          "charge_budget": true,
+          "estimate_budget": true,
+          "energy_budget": true,
+          "losses": true,
+          "stored_energy": true,
+          "interval_budgets": true,
+          "state_invariants": true,
+          "permission_gate": true,
+          "bounds": true,
+          "restart_slew": true,
+          "no_initial_current": true,
+          "shutdown": true,
+          "no_driver_false_fault": true,
+          "physical_decay": true,
+          "loaded_decay_exercised": true
+        },
+        "metrics": {
+          "peak_current_a": 3.1978391735621945,
+          "minimum_bus_v": 96.0,
+          "maximum_bus_v": 97.7727153408423,
+          "bus_overshoot_above_96_v": 1.7727153408422964,
+          "energy_sum_abs_j": 1.9551502408883966e-09,
+          "energy_signed_j": -1.8311970989760236e-09,
+          "saturation_duration_s": 0.0,
+          "resets_s": [],
+          "final_current_a": 0.0,
+          "final_bus_v": 96.00000046881081,
+          "final_soc": 0.5999639633033852,
+          "tracking_max_a": 2.9995682429841906,
+          "outcome": "COMPLETED",
+          "disable_events": [
+            {
+              "command_s": 0.5,
+              "current_at_command_a": 2.9995682429841906,
+              "actual_off_s": 0.502,
+              "zero_current_s": 0.5028,
+              "decay_s": 0.0008000000000000229
+            }
+          ],
+          "driver_fault_time_s": null,
+          "first_protective_state_s": 0.5,
+          "global_latch_time_s": 0.5,
+          "bus_trip_time_s": null
+        }
+      },
+      "stuck_enabled": {
+        "samples": 10001,
+        "checks": {
+          "complete_finite": true,
+          "charge_budget": true,
+          "estimate_budget": true,
+          "energy_budget": true,
+          "losses": true,
+          "stored_energy": true,
+          "interval_budgets": true,
+          "state_invariants": true,
+          "permission_gate": true,
+          "bounds": true,
+          "restart_slew": true,
+          "no_initial_current": true,
+          "shutdown": true,
+          "driver_diagnosis": true,
+          "failed_interruption_visible": true,
+          "physical_decay": true
+        },
+        "metrics": {
+          "peak_current_a": 3.1978391735621945,
+          "minimum_bus_v": 96.0,
+          "maximum_bus_v": 97.77885572648503,
+          "bus_overshoot_above_96_v": 1.778855726485034,
+          "energy_sum_abs_j": 1.5502712281996027e-09,
+          "energy_signed_j": -5.427074897584949e-10,
+          "saturation_duration_s": 0.0,
+          "resets_s": [],
+          "final_current_a": 2.956467117307485,
+          "final_bus_v": 97.76576576414129,
+          "final_soc": 0.5998405326996471,
+          "tracking_max_a": 2.9995682429841906,
+          "outcome": "ACTUATOR_FAILED_TO_INHIBIT",
+          "disable_events": [
+            {
+              "command_s": 0.5,
+              "actual_off_s": null,
+              "zero_current_s": null,
+              "outcome": "FAILED_TO_INHIBIT"
+            }
+          ],
+          "driver_fault_time_s": 0.505,
+          "first_protective_state_s": 0.5,
+          "global_latch_time_s": 0.5,
+          "bus_trip_time_s": null
+        }
+      }
+    },
+    "python_oracle_against_frozen_vectors": {
+      "cases": 65,
+      "observations": 653
+    }
+  },
+  "earlier_detached_replay_using_existing_binary": {
+    "mode": "Host-compiled C vectors",
+    "cases": 65,
+    "observations": 653
+  },
+  "fresh_native_rebuild_and_replay": {
+    "compiler": "GCC 16.2.0 (w64devkit 2.12.1 x64)",
+    "target": "x86_64-w64-mingw32",
+    "cases": 65,
+    "observations": 653
+  },
+  "fresh_host_edge_comparisons": 8,
+  "generated_optional_mil_input_cases": 56,
+  "missing_input_checks": {
+    "frozen_vector_fixture": "expected failure with restore instructions",
+    "native_manifest": "expected failure with optional workflow instructions",
+    "malformed_native_manifest": "controlled failure for non-object and incomplete manifests",
+    "existing_demo_directory": "controlled failure; existing output preserved"
+  }
+}

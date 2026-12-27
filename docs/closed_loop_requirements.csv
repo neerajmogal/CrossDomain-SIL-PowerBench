@@ -1,0 +1,9 @@
+requirement,acceptance,verification
+CL-001,"Signed normal operation; settled error <=.05 A; normal 90..102 V and peak <=8.5 A; reference <=7 A and slew <=100 A/s","tracking;nominal_envelope;bounds;restart_slew;no_false_fault"
+CL-002,"Sign permissions enforced; directional detection <=10 ms; invalid/stale/raw OC fast gate <=h; persistent OC latch <=20 ms","permission_gate;state_invariants;directional_detection;opposite_direction;fast_inhibit;latched"
+CL-003,"Driver off after configured delay within h; loaded residual current persists then <=1e-6 A within 20 ms after actual off; no energy erase; bus trip/retained energy","physical_decay;loaded_decay_exercised;stored_energy;interval_budgets;bus_trip;bus_energy_retained"
+CL-004,"Rising reset after five safe observations; early/held denied; three further recovery observations; repeated cycles","reset_edges;unsafe_reset_denied;recovery_dwell;restart_slew"
+CL-005,"Mismatch diagnosis 5 ms within h; failed actuator never called successful interruption; correct delays no false fault","driver_diagnosis;failed_interruption_visible;no_driver_false_fault;physical_decay"
+CL-006,"Signed and absolute-sum converter residual <=1e-7 J; true and accepted-measurement SOC budgets <=1e-10; nonnegative losses; complete finite traces","complete_finite;charge_budget;estimate_budget;energy_budget;losses;interval_budgets"
+CL-007,"Independent MATLAB/Simulink same exogenous inputs; trace <=1e-7 absolute and SOC <=1e-10; discrete exact; saved/reopened execution","matlab_agreement;simulink_agreement;matlab_contracts;simulink_contracts;saved_reopened;source_snapshot_integrity"
+CL-008,"h/2 and h/4 plus continuous RK4 final i/V <=.01 and SOC <=1e-6; events <=1 ms; solver scheduling unchanged; seven log mutations rejected","refinement;rk4_supplement;solver_scheduler;negative_mutations"
