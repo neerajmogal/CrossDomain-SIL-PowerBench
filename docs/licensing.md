@@ -7,11 +7,8 @@ own terms. Dataset citations and aggregate study outcomes are included for
 attribution and interpretation.
 
 The owner set the engineering scope and supplied project resources.
-Substantial code, modeling, testing and documentation used AI assistance.
-OpenAI's European terms assign OpenAI's rights in output to the user to the
-extent permitted by law. Copyrightability, other parties' rights and the
+Copyrightability, other parties' rights and the
 owner's authority over contributions remain separate questions.
-[OpenAI European Terms of Use](https://openai.com/policies/eu-terms-of-use/)
 
 The source and provenance review found project-authored implementations and
 references to established methods. No copied publisher figure, borrowed
