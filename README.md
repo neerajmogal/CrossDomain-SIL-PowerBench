@@ -117,6 +117,5 @@ measurement uncertainty, better low-SOC and current/history coverage, and a
 fresh independently reserved evaluation after qualification. A separate
 hardware study would need device, driver and residual-energy evidence.
 
-The project used substantial AI assistance for implementation, testing,
-analysis and documentation. [MIT licence](LICENSE) · [Contribution and licence scope](docs/licensing.md) ·
+[MIT licence](LICENSE) · [Contribution and licence scope](docs/licensing.md) ·
 [Third-party notices](THIRD_PARTY_NOTICES.md) · [Draft release notes](RELEASE_NOTES.md)
