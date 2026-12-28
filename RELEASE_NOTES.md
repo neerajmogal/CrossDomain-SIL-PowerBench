@@ -1,6 +1,10 @@
-# CrossDomain SIL PowerBench v0.9.0 — Research Prototype
+# CrossDomain SIL PowerBench v0.9.1 — Research Prototype
 
 Draft prerelease notes.
+
+This version revises the README and licence notes. The code, tests and
+recorded evidence are unchanged from v0.9.0, and the results below come from
+the verification of that release.
 
 PowerBench studies how a battery supervisor and bidirectional converter
 respond when sensor readings, control requests and driver behavior disagree.

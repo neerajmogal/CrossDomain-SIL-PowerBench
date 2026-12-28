@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.9.1 | Documentation update
+
+- Revised the README and licence notes. The code, tests and recorded evidence
+  are unchanged from v0.9.0.
+
 ## v0.9.0 | Research Prototype 0.9
 
 - Packaged an offline Python demonstration with two synthetic profiles, a
